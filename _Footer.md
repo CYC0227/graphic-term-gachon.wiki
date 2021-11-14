@@ -1,10 +1,12 @@
-## Ghost Maze Runner 
-### Info
+#Ghost Maze Runner 
+
+## Info
 This game is about escaping the maze by avoiding ghosts. Your character starts at the starting line. Ghosts are wandering in the middle of the maze. If you can't avoid the ghost, your character's speed will be slowed down. If you encounter a ghost twice, it's game over. Let's escape the maze by avoiding the ghosts!
-### Technology
+
+## Technology
 WebGL (Babylon.js)
 
-### References
+## References
 We made a game with reference to [spacy-lookups-data](https://github.com/To-Fujita/Babylon.js_3D_Graphics) 
 
 
