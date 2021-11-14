@@ -1,7 +1,7 @@
 # Ghost Maze Runner 
 
 ## Info
-This game is about escaping the maze by avoiding ghosts. 
+This game is about escaping the maze by avoiding ghosts.<br>
 Your character starts at the starting line. 
 Ghosts are wandering in the middle of the maze. 
 If you can't avoid the ghost, your character's speed will be slowed down. If you encounter a ghost twice, it's game over.
