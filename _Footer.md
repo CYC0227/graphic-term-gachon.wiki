@@ -2,9 +2,9 @@
 
 ## Info
 This game is about escaping the maze by avoiding ghosts.<br>
-Your character starts at the starting line. <br>
+Your character starts at the starting point. <br>
 Ghosts are wandering in the middle of the maze. <br>
-If you can't avoid the ghost, your character's speed will be slowed down. If you encounter a ghost twice, it's game over.<br>
+If you can't avoid the ghost, your character's speed will be slow down. If you encounter a ghost twice, it will be game over.<br>
 Let's escape the maze by avoiding the ghosts!<br>
 
 ## Technology
@@ -17,7 +17,7 @@ We made a game with reference to [spacy-lookups-data](https://github.com/To-Fuji
 ## Feature
 
 ### 1. Character motion
-Our game's players and monsters (ghosts) form a lively screen because they move their arms, legs, and bodies on the move.<br>
+Our game's player and monsters (ghosts) form a lively screen because they move their arms, legs, and bodies on the move.<br>
 This is because we only selected the ones with motion when choosing a model.<br>
 
 ### 2. Light
