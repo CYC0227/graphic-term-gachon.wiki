@@ -28,3 +28,6 @@ Since the game has a scary atmosphere, it has a dark background overall and only
 Our game paid attention not only to cool graphics but also to the fun of the game.<br>
 Players cannot freely pass through the walls of the maze, but ghosts do not.<br>
 You can have a thrilling experience due to a ghost that suddenly appears between walls.
+
+### 4.maze background
+In order to enjoy the game more realistically, the background of the maze is composed of bushes.
